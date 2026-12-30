@@ -72,4 +72,4 @@ MIT License - feel free to use this template for your own academic website.
 
 ---
 
-*Last updated: February 2026*
+*Last updated: December 2026*
